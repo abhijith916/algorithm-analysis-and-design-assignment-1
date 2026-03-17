@@ -1,0 +1,7 @@
+Topological Sort Results
+
+Kahn's Algorithm:
+A B C D E
+
+DFS-Based:
+B A C D E
